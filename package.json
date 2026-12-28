@@ -1,0 +1,6 @@
+{
+  "name": "danial-niazi-site",
+  "private": true,
+  "type": "module",
+  "description": "Static site for Danial Niazi — independent web developer. No build step required."
+}
